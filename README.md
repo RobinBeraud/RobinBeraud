@@ -1,6 +1,6 @@
 # Hi, I'm Robin 👋
 
-Agile coach and trainer for 15 years (SAFe SPC, PSM III), based in Paris. These days I spend most of my time putting AI agents to work in real teams, and I publish what I build along the way.
+Agile coach and trainer for 15 years (SAFe SPC, PSM III). These days I spend most of my time putting AI agents to work in real teams, and I publish what I build along the way.
 
 Founder of [Corporate Mavericks](https://corporatemavericks.com), a training and consulting company: management, agility and AI, taught by people who practise it.
 
