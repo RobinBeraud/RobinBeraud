@@ -8,10 +8,21 @@ Founder of [Corporate Mavericks](https://corporatemavericks.com), a training and
 
 | Project | What it is |
 |---|---|
-| [**hermes-skills**](https://github.com/RobinBeraud/hermes-skills) | 110+ open-source skills for [Hermes Agent](https://github.com/NousResearch/hermes-agent): content, DevOps, research, SEO, security. One command to install, validated in CI. Contributions welcome. |
+| [**hermes-skills**](https://github.com/RobinBeraud/hermes-skills) | 85+ open-source skills for [Hermes Agent](https://github.com/NousResearch/hermes-agent): content, DevOps, research, SEO, security. One command to install, validated in CI. Contributions welcome. |
 | [**claude-qa-skills**](https://github.com/RobinBeraud/claude-qa-skills) | 119 QA and developer skills for Claude Code, in 19 plugins: test strategy, unit and mutation testing, DORA and EBM metrics, legacy code, security. |
 | [**strata-charts**](https://github.com/RobinBeraud/strata-charts) | Accessible charts in about 32 kB, zero dependencies: 15 chart types, keyboard and screen-reader support, dark mode. On npm. |
 | [**reachy-mini-body-mcp**](https://github.com/RobinBeraud/reachy-mini-body-mcp) | An MCP server that gives an AI agent a safe, bounded body in a Reachy Mini robot. Early, simulator only for now. |
+
+## Tools for agile teams
+
+Free, in the browser, no account. The code is open if you want to adapt them.
+
+| Tool | What it is |
+|---|---|
+| [**Kanban Flow Simulator**](https://github.com/RobinBeraud/kanban-simulator) | Set WIP limits, team skills and arrival patterns, press play, read the cumulative flow diagram. Six ready-made scenarios. [Try it](https://coach-agile.com/simulateur-kanban/) |
+| [**Agile Signals**](https://github.com/RobinBeraud/Agile-Signals) | Start from the problem your team has, get to the right metrics and the next workshop. 200 metrics, 50 signals, FR/EN. [Try it](https://coach-agile.com/agile-signals/) |
+| [**Decision Radar**](https://github.com/RobinBeraud/decision-radar) | One page to see whether a team is exploring, arbitrating, executing or going round in circles. [Try it](https://robinberaud.github.io/decision-radar/) |
+| [**Coach Agile Insights**](https://github.com/RobinBeraud/coach-agile-insights) | Powerful questions asked live, answered anonymously. FastAPI + HTMX, self-hosted. |
 
 ## Want to contribute?
 
